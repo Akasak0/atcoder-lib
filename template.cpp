@@ -20,6 +20,7 @@ using unwaighted_Graph = vector<vector<int>>;
 #define all(v) v.begin(), v.end()
 #define rall(v) v.rbegin(), v.rend()
 #define unless(c) if(!(c))
+#define untill(c) while(!(c))
 const int inf = INT_MAX;
 const ll INF = LLONG_MAX;
 
